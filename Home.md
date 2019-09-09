@@ -2,23 +2,30 @@ Welcome to the oraclemonitorREST wiki!
 
 Endpoints :
     
-    http://0.0.0.0:5600/sysinfo
-    http://0.0.0.0:5600/                   /basicinfo
-     http://0.0.0.0:5600/                   temptbslist
+ http://0.0.0.0:5600/sysinfo
+ http://0.0.0.0:5600/basicinfo                
+ http://0.0.0.0:5600/temptbslist                 
+ http://0.0.0.0:5600/tbslist
+ http://0.0.0.0:5600/defaulttbslist
+ http://0.0.0.0:5600/userspaceused
+ http://0.0.0.0:5600/tbsquota
+ http://0.0.0.0:5600/fralist
+ http://0.0.0.0:5600/recolist
+ http://0.0.0.0:5600/datafilelist
  http://0.0.0.0:5600/
- http://0.0.0.0:5600/
- http://0.0.0.0:5600/
- http://0.0.0.0:5600/
- http://0.0.0.0:5600/
- http://0.0.0.0:5600/
- http://0.0.0.0:5600/
-tbslist
-  defaulttbslist
- userspaceused
-tbsquota
-    api.add_resource(Frastatus, '/fralist')
-    api.add_resource(Recousage, '/recolist')
-    api.add_resource(Datafileusage, '/datafilelist')
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+
+
+
+ 
+
+    api.add_resource(Frastatus, '/')
+    api.add_resource(Recousage, '/')
+    api.add_resource(Datafileusage, '/')
     api.add_resource(Loginfo, '/loginfo')
     api.add_resource(Alertlog, '/alertlog')
     api.add_resource(Rmanstartnstop, '/rmanstartnstop')
