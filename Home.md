@@ -18,19 +18,17 @@ Endpoints :
 *  `http://0.0.0.0:5600/rmanrunning`
 *  `http://0.0.0.0:5600/rmanhist`
 *  `http://0.0.0.0:5600/`
+    http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
+http://0.0.0.0:5600/
 
 
 
  
 
-    api.add_resource(Frastatus, '/')
-    api.add_resource(Recousage, '/')
-    api.add_resource(Datafileusage, '/')
-    api.add_resource(Loginfo, '/')
-    api.add_resource(Alertlog, '/')
-    api.add_resource(Rmanstartnstop, '/')
-    api.add_resource(Rmanrunning, '/')
-    api.add_resource(Rmanhistory, '/')
     api.add_resource(Listenerlog, '/listenerlog')
     api.add_resource(Lockedobj, '/lockedobj')
     api.add_resource(Pgainfo, '/pgainfo')
