@@ -17,23 +17,14 @@ Endpoints :
 *  `http://0.0.0.0:5600/rmanstartnstop`
 *  `http://0.0.0.0:5600/rmanrunning`
 *  `http://0.0.0.0:5600/rmanhist`
-*  `http://0.0.0.0:5600/`
-    http://0.0.0.0:5600/
-http://0.0.0.0:5600/
-http://0.0.0.0:5600/
-http://0.0.0.0:5600/
-http://0.0.0.0:5600/
-http://0.0.0.0:5600/
+*  `http://0.0.0.0:5600/listenerlog `
+* http://0.0.0.0:5600/lockedobj
+* http://0.0.0.0:5600/pgainfo
+* http://0.0.0.0:5600/asmdiskinfo
+* http://0.0.0.0:5600/asmstatinfo
+* http://0.0.0.0:5600/racstat
+* http://0.0.0.0:5600/ssh
+* http://0.0.0.0:5600/statgather
 
 
 
- 
-
-    api.add_resource(Listenerlog, '/listenerlog')
-    api.add_resource(Lockedobj, '/lockedobj')
-    api.add_resource(Pgainfo, '/pgainfo')
-    api.add_resource(Asmdiskinfo, '/asmdiskinfo')
-    api.add_resource(Asmstatinfo, '/asmstatinfo')
-    api.add_resource(Racinstance, '/racstat')
-    api.add_resource(Sshconnectivity, '/ssh')
-    api.add_resource(Statgather, '/statgather')
