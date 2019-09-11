@@ -1,5 +1,9 @@
 Welcome to the oraclemonitorREST wiki!
 
+all requests are available at :
+
+`https://explore.postman.com/templates/3706`
+
 Endpoints :
     
 * ` http://0.0.0.0:5600/sysinfo`
@@ -25,6 +29,5 @@ Endpoints :
 * http://0.0.0.0:5600/racstat
 * http://0.0.0.0:5600/ssh
 * http://0.0.0.0:5600/statgather
-
 
 
